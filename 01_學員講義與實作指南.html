@@ -426,7 +426,7 @@ details{border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin
 <li>登入 ChatGPT 網頁版，從左側選單打開「外掛程式」。</li>
 <li>搜尋 <code>Grill</code>，點 <strong>GrillMe</strong>；也可以直接開 <a href="https://chatgpt.com/plugins/plugins_6aa30960611c8191b70ef0323cce74a0" target="_blank" rel="noopener noreferrer">GrillMe 外掛頁面</a>。</li>
 <li>按「安裝外掛程式」，完成後回到對話頁。</li>
-<li>開新對話，在輸入框選取 <strong>GrillMe</strong>（介面上的外掛或工具選單）。</li>
+<li>開新對話，在輸入框打 <code>@Grill</code>，點選跳出的 <strong>GrillMe</strong>；輸入框出現 GrillMe 標籤後，再貼指令。</li>
 </ol>
 <p>看不到「外掛程式」或不能安裝也沒關係：直接貼下面同一段指令，方法相同，記得在課堂紀錄註明。外掛由第三方提供，真實業務資料仍依校方規範，只放虛構或去識別的內容。</p>
 <h3>準備素材：不要只說「我要一個系統」</h3>
@@ -491,11 +491,11 @@ details{border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin
 
 <h3>用 GrillMe 開需求</h3>
 <ol>
-<li>開新對話，選取 <strong>GrillMe</strong>，複製下面的指令，補上 S01、S02 的內容。先不要貼 S03、S04。</li>
+<li>開新對話，輸入 <code>@Grill</code> 選取 <strong>GrillMe</strong>，複製下面的指令，補上 S01、S02 的內容。先不要貼 S03、S04。</li>
 <li>第一題由講師在台上扮演業務代表示範。之後每次 AI 問一題，你就到<a href="02_%E7%B7%B4%E7%BF%92%E8%B3%87%E6%96%99/01_%E8%A8%AD%E5%82%99%E5%A0%B1%E4%BF%AE_%E5%8E%9F%E5%A7%8B%E8%B3%87%E6%96%99.html">原始資料</a>的 S03（業務代表的補充回答）找對應的答案，連同 C 編號貼回；S03 找不到答案的，就回答「不知道」。看 AI 讀回是否正確。</li>
 <li>問兩三題即可。講師提示時，用「先整理」指令結束追問。完整的 S03 留到單元四生成時一起貼。</li>
 </ol>
-<p>GrillMe 預設一輪會問一組問題並附建議答案；下面的指令要求一次只問一題，課堂上最多三題。建議答案只是 AI 的建議，回「好」不代表同意。</p>
+<p>GrillMe 預設一輪會問一組問題並附建議答案；下面的指令要求一次只問一題，課堂上最多三題。建議答案只是 AI 的建議，回「好」不代表同意。GrillMe 有時會列出 A、B、C 選項和「送出回答」按鈕，可以點選，也可以直接在輸入框打字回答。</p>
 <details class="source-card"><summary>展開：S03 業務代表的補充回答（AI 追問時才展開查；單元四整段貼給 AI）</summary><div class="code-card"><div class="code-tools"><span>S03 業務代表的補充回答</span><button type="button" data-copy="copy-14" aria-label="複製S03 業務代表的補充回答">複製此段</button></div><pre id="copy-14" tabindex="0">## S03 AI 追問後的補充訪談
 
 **閱讀時點：AI 開始追問後，再依問題來這裡找答案。** 這些是虛構業務代表的回答（第一題由講師在台上示範）。這些是本教材新增的教學條件，在本案例中可引用；真實業務須重新確認，不能直接套用。
@@ -578,7 +578,7 @@ AI 建議不能寫成決定；沒有回答也不算同意。
 <div class="code-card"><div class="code-tools"><span>可複製的指令或文字</span><button type="button" data-copy="copy-3" aria-label="複製可複製的指令或文字">複製此段</button></div><pre id="copy-3" tabindex="0">停止追問，開始寫規格。請用我提供的範本，完成開頭表格與第 1～6 節；第 7 節保留標題，內容寫「待補」；第 8 節列出目前所有待確認。更新日期寫 [今天日期]。
 寫法請照「寫作六招」：
 1. 用詞一致：角色只用「提單人、承辦、管理者」，單據叫「報修單」，狀態只用「待指派、處理中、待確認、已結案、已取消」，並在第 1.4 節列出用詞表。
-2. 規則用 R 編號，寫成「條件 → 誰 → 做什麼 → 結果」，一條只講一件事，附 S02 F 或 S03 C 來源。
+2. 規則用 R 編號，寫成「條件 → 誰 → 做什麼 → 結果」，一條只講一件事，附 S02 F 或 S03 C 來源。同一個動作做不成時（例如空白、缺件），寫在同一條規則的「不符合或不允許時」，不要另開一條規則。
 3. 不用「相關人員、盡快、適當、必要時」這類模糊詞；沒有來源的數字、期限、名單、通知、自動處理一律不寫，改列 Q。
 4. 權限分「看得到」與「能做什麼」，並寫出沒有權限時的結果；每個欄位寫出漏填時會怎樣。
 5. 第 4.1 節寫狀態表：每個狀態在等誰、可以做的事與下一個狀態、不允許什麼。
@@ -976,7 +976,7 @@ S03：[貼上補充訪談]
 <td>這一步不順利時怎麼走：回到第幾步、交給誰，或結束。狀態有變就在括號寫出來。</td>
 </tr>
 </tbody></table></div>
-<div class="excel-card"><p><a class="button-link" href="02_%E7%B7%B4%E7%BF%92%E8%B3%87%E6%96%99/04_%E8%A8%AD%E5%82%99%E5%A0%B1%E4%BF%AE_Excel%E6%B5%81%E7%A8%8B%E8%A1%A8.xlsx" download>下載 Excel 流程公版（.xlsx）</a></p><p class="excel-note">用 Excel 開啟後，在下方空白公版填寫；寫完框選四列（含左邊的列名）複製給 AI。以下是公版內容預覽。</p><h4>上方：設備報修範例</h4><div class="table-wrap"><table class="excel-table"><tr><th>順序</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th></tr><tr><th>誰</th><td>提單人</td><td>系統</td><td>管理者</td><td>承辦</td><td>提單人</td><td>系統</td></tr><tr><th>做什麼</th><td>填地點、設備、問題描述並送出</td><td>三項必填都有填？有就成立報修單（待指派）</td><td>指定承辦（處理中）</td><td>填處理結果並送出</td><td>處理結果有填就等提單人確認（待確認）：修好了嗎？</td><td>結案（已結案）</td></tr><tr><th>例外或不是時</th><td></td><td>沒填齊：提示缺項，保留已填內容，回第 1 步</td><td>指定承辦之前，提單人可以取消：結束（已取消）</td><td>結果空白：提示補填，留在第 4 步（處理中）</td><td>仍有問題：填原因，退回第 4 步由原承辦處理（處理中）；原因空白要補填</td><td></td></tr></table></div><h4>下方：空白公版</h4><div class="table-wrap"><table class="excel-table"><tr><th>順序</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th></tr><tr><th>誰</th><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><th>做什麼</th><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><th>例外或不是時</th><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr></table></div></div><div class="code-card"><div class="code-tools"><span>空白公版：沒有 Excel 時，可複製貼到 Excel 或 Google 試算表</span><button type="button" data-copy="copy-19" aria-label="複製空白公版：沒有 Excel 時，可複製貼到 Excel 或 Google 試算表">複製此段</button></div><pre id="copy-19" tabindex="0">順序	1	2	3	4	5	6	7	8
+<div class="excel-card"><p><a class="button-link" href="02_%E7%B7%B4%E7%BF%92%E8%B3%87%E6%96%99/04_%E8%A8%AD%E5%82%99%E5%A0%B1%E4%BF%AE_Excel%E6%B5%81%E7%A8%8B%E8%A1%A8.xlsx" download>下載 Excel 流程公版（.xlsx）</a></p><p class="excel-note">用 Excel 開啟後，在下方空白公版填寫；寫完框選四列（含左邊的列名）複製給 AI。以下是公版內容預覽。</p><h4>上方：設備報修範例</h4><div class="table-wrap"><table class="excel-table"><tr><th>順序</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th></tr><tr><th>誰</th><td>提單人</td><td>系統</td><td>管理者</td><td>承辦</td><td>提單人</td><td>系統</td></tr><tr><th>做什麼</th><td>填地點、設備、問題描述並送出</td><td>三項必填都有填？有就成立報修單（待指派）</td><td>指定承辦（處理中）</td><td>填處理結果並送出</td><td>處理結果有填就等提單人確認（待確認）：修好了嗎？</td><td>結案（已結案）</td></tr><tr><th>例外或不是時</th><td></td><td>沒填齊：提示缺項，保留已填內容，回第 1 步</td><td>指定承辦之前，提單人可以取消：結束（已取消）</td><td>結果空白：提示補填，留在第 4 步（處理中）</td><td>仍有問題：填原因，退回第 4 步由原承辦處理（處理中）；原因空白：提示補填，留在第 5 步（待確認）</td><td></td></tr></table></div><h4>下方：空白公版</h4><div class="table-wrap"><table class="excel-table"><tr><th>順序</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th></tr><tr><th>誰</th><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><th>做什麼</th><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><th>例外或不是時</th><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr></table></div></div><div class="code-card"><div class="code-tools"><span>空白公版：沒有 Excel 時，可複製貼到 Excel 或 Google 試算表</span><button type="button" data-copy="copy-19" aria-label="複製空白公版：沒有 Excel 時，可複製貼到 Excel 或 Google 試算表">複製此段</button></div><pre id="copy-19" tabindex="0">順序	1	2	3	4	5	6	7	8
 誰								
 做什麼								
 例外或不是時								</pre></div>
@@ -985,7 +985,7 @@ S03：[貼上補充訪談]
 <div class="code-card"><div class="code-tools"><span>可複製的指令或文字</span><button type="button" data-copy="copy-5" aria-label="複製可複製的指令或文字">複製此段</button></div><pre id="copy-5" tabindex="0">順序	1	2	3	4	5	6
 誰	提單人	系統	管理者	承辦	提單人	系統
 做什麼	填地點、設備、問題描述並送出	三項必填都有填？有就成立報修單（待指派）	指定承辦（處理中）	填處理結果並送出	處理結果有填就等提單人確認（待確認）：修好了嗎？	結案（已結案）
-例外或不是時		沒填齊：提示缺項，保留已填內容，回第 1 步	指定承辦之前，提單人可以取消：結束（已取消）	結果空白：提示補填，留在第 4 步（處理中）	仍有問題：填原因，退回第 4 步由原承辦處理（處理中）；原因空白要補填	
+例外或不是時		沒填齊：提示缺項，保留已填內容，回第 1 步	指定承辦之前，提單人可以取消：結束（已取消）	結果空白：提示補填，留在第 4 步（處理中）	仍有問題：填原因，退回第 4 步由原承辦處理（處理中）；原因空白：提示補填，留在第 5 步（待確認）	
 </pre></div>
 <p><strong>課堂做法</strong>：先依自己規格的第 4、5 節，在下方空白公版寫；寫完再對照上方範例，看有沒有漏掉缺件、取消或仍有問題的路。來不及時直接用上方範例。</p>
 <p>Excel 只寫主要流程。權限、處理紀錄等每一步都適用的規則，留在規格文字，不用塞進每一格。</p>
@@ -1009,7 +1009,7 @@ S03：[貼上補充訪談]
 <h3>6 貼回文件，走讀三條路</h3>
 <ol>
 <li>用 MarkText 開自己的規格，切到原始碼模式，找到第 4.2 節。</li>
-<li>貼上完整的 mermaid 區塊，開頭的三個反引號加 <code>mermaid</code>、結尾的三個反引號都要有。程式碼框右上角的複製鈕只會複製圖的正文，貼上後要自己補上這兩行。</li>
+<li>貼上完整的 mermaid 區塊，開頭的三個反引號加 <code>mermaid</code>、結尾的三個反引號都要有。程式碼框右上角的複製鈕只會複製圖的正文，貼上後要自己補上這兩行。ChatGPT 通常會直接把圖畫出來：把滑鼠移到圖上，按右上角的「⋯」→「複製為程式碼」（想先看原文就選「顯示原始碼」）。</li>
 <li>切回即時呈現，看得到圖後按 <code>Ctrl+S</code>，關閉再重開一次。</li>
 <li>用手指沿著圖走三條路，同時對照第 4.1 節狀態表與第 5 節規則：<ul>
 <li><strong>正常</strong>：從開始走到「已結案」，中間的狀態依序是待指派、處理中、待確認。</li>
@@ -1093,13 +1093,13 @@ flowchart TD
 <h2 id="section-9">單元六：驗收、待確認與交付</h2>
 <h3>請 AI 補驗收與待確認</h3>
 <div class="code-card"><div class="code-tools"><span>可複製的指令或文字</span><button type="button" data-copy="copy-8" aria-label="複製可複製的指令或文字">複製此段</button></div><pre id="copy-8" tabindex="0">請依目前的規格與流程圖，完成第 7 節。
-1. 寫三個驗收案例：正常完成、例外（退回或缺件）、權限邊界各一個。用表格三段式：前提、操作、看得到的結果，並寫對應的 R 編號。可使用 S04 的角色代號 A、B、H、M 與練習資料。
+1. 寫三個驗收案例：正常完成、例外（退回或缺件）、權限邊界各一個，編號用 AC01～AC03。照範本第 7 節的表格，一列一個案例，三段式：前提、操作、看得到的結果，並寫對應的 R 編號。可使用 S04 的角色代號 A、B、H、M 與練習資料。
 2. 在驗收表下方列「規則與驗收對照」表，沒有案例的規則寫「尚無案例，待補」。
 3. 寫案例時發現規格不清楚的地方，列成新的 Q（問題、問誰、影響哪裡），「未回答前怎麼做」寫「先不做」；不要直接改規則。
 這是文件走讀，不能寫成系統已測試通過。
 
 S04：[貼上練習資料]
-規格：[貼上目前的規格]
+規格：[從檔案貼上目前的規格全文，包含第 4.2 節的流程圖]
 </pre></div>
 <details class="source-card"><summary>展開：S04 練習資料與角色代號（單元六貼給 AI）</summary><div class="code-card"><div class="code-tools"><span>S04 練習資料與角色代號</span><button type="button" data-copy="copy-17" aria-label="複製S04 練習資料與角色代號">複製此段</button></div><pre id="copy-17" tabindex="0">## S04 練習資料與模擬現象
 
@@ -1126,6 +1126,7 @@ S04：[貼上練習資料]
 
 T09 沒有提供伺服器、資料庫或網路證據。可以記錄現象與轉交資料，不能寫成「已證實資料庫故障」。本案例不操作正式系統，也不測試真實權限。</pre></div></details>
 
+<p>即使在同一段對話，也要從檔案重新貼上規格全文。對話很長時，AI 會記不清前面的規則編號，驗收對照表就會對錯號。貼上的內容很長時，ChatGPT 會把它收成輸入框上方的附件標籤，直接按送出即可。出現「長對話中準確度會降低」的提示時，開新對話，貼上同一段指令與規格全文。</p>
 <p>把驗收表與對照表貼回第 7 節，新的 Q 接在第 8 節最後。完整的工程師視角檢查留到課後，用 <span title="課後案例包，課堂結束時另外提供">09 指令 6</span> 在新對話裡做。若 AI 重貼整份文件，先比對原本已確認的第 1～6 節，不接受沒說明的規則變更。更新日期後保存並重開。</p>
 <h3>兩人一組：一人扮工程師，只看文件提問</h3>
 <p>扮工程師的人只看對方的文件，不聽口頭解釋，用這張提問卡提問：</p>

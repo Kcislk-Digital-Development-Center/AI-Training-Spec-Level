@@ -9,8 +9,11 @@ main{min-width:0;background:var(--paper);padding:40px 48px;border:1px solid var(
 .code-card{border:1px solid #cdc5e6;border-radius:12px;background:#faf9fd;margin:20px 0;overflow:hidden}.code-tools{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 16px;background:var(--soft);font-size:14px;font-weight:650}.code-card pre{margin:0;padding:20px 22px;overflow:auto;max-height:580px;white-space:pre-wrap;overflow-wrap:anywhere;font-family:inherit;font-size:17px;line-height:1.9}.code-card pre code{background:transparent;padding:0;border-radius:0;font-family:inherit}
 button{font-family:inherit;font-size:15px;font-weight:700;padding:9px 16px;border:1px solid var(--accent);border-radius:8px;background:var(--accent);color:#fff;cursor:pointer;min-height:42px}button:hover{filter:brightness(.95)}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #f1ac38;outline-offset:3px}
 details{border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:16px 0;background:#fcfbfe}details summary{cursor:pointer;font-weight:700;color:var(--navy)}.source-card{border-color:#cdc5e6}.button-link{display:inline-block;background:var(--accent);color:#fff;padding:10px 20px;border-radius:8px;text-decoration:none;font-weight:700}.button-link:hover{filter:brightness(.95)}.excel-card{border:1px solid #cdc5e6;border-radius:14px;padding:18px 22px;margin:20px 0;background:#fcfbfe}.excel-note{font-size:16px;color:var(--muted)}.excel-table th,.excel-table td{min-width:120px;font-size:15px}.excel-table td{height:56px}.page-note{border:1px solid #d6cfee;background:#f6f3fd;border-radius:12px;padding:15px 20px;font-size:16px}.footer{font-size:14px;color:var(--muted);margin-top:40px;border-top:1px solid var(--line);padding-top:18px}#copy-status{position:fixed;bottom:20px;right:20px;z-index:10;background:var(--navy);color:#fff;max-width:min(440px,90vw);padding:12px 18px;border-radius:10px;box-shadow:0 6px 20px #2f2a5226}#copy-status:empty{display:none}
-@media(max-width:980px){.layout{grid-template-columns:1fr;margin:20px auto;padding:0 14px}.sidebar{position:static;max-height:250px}.sidebar a{display:inline-block;margin:2px}main{padding:26px 22px}h1{font-size:28px}h2{font-size:24px}.topbar{padding:12px 16px;flex-wrap:wrap}.brand{font-size:14px}body{font-size:17px}table{min-width:560px}}
-@media print{@page{size:A4;margin:16mm}body{background:#fff;font-size:10.5pt;line-height:1.65}.topbar,.sidebar,.code-tools,#copy-status{display:none!important}.layout{display:block;margin:0;padding:0;max-width:none}main{padding:0;border:0;border-radius:0}h1{font-size:22pt}h2{font-size:16pt;margin-top:22pt;padding-top:12pt;break-after:avoid}h3,h4{font-size:12pt;break-after:avoid}.code-card{break-inside:avoid}.code-card pre{max-height:none;overflow:visible;font-size:10pt;line-height:1.6;padding:10pt}.table-wrap{overflow:visible}table{min-width:0;font-size:9pt;line-height:1.5}tr{break-inside:avoid}th,td{padding:6pt}a{color:inherit}img{max-height:160mm;object-fit:contain;break-inside:avoid}details{padding:8pt}}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;height:calc(100vh - 110px);min-height:480px;margin:24px 0;scroll-margin-top:90px}.split-pane{height:100%;overflow:auto;overscroll-behavior:contain;border:1px solid var(--line);border-radius:14px;padding:4px 20px 18px;background:#fff}.split-spec{background:#fcfbfe}.split-pane h2{margin-top:14px;padding-top:0;border-top:0}.split-pane table{min-width:0;font-size:15px}.split-pane th,.split-pane td{padding:8px 10px}
+.answer-card{border:1px solid var(--line);border-left:6px solid var(--accent);border-radius:12px;padding:12px 18px 4px;margin:16px 0;background:#fff;break-inside:avoid}.answer-card>p:first-child{margin:4px 0}.answer-q{margin:4px 0 10px;font-size:17px}.answer-card .table-wrap{margin:8px 0 12px}.answer-card table{min-width:0!important;font-size:16px}.answer-card thead{display:none}.answer-card td:first-child{width:7.5em;font-weight:700;color:var(--navy);white-space:nowrap;background:var(--soft)}.answer-card tbody tr:first-child td:last-child{font-weight:700;color:#1d6b46}.answer-card tbody tr:nth-child(even){background:transparent}
+@media(max-width:1180px){.layout:has(.split){grid-template-columns:minmax(0,1fr)}.layout:has(.split) .sidebar{display:none}}
+@media(max-width:980px){.split{grid-template-columns:1fr;height:auto;min-height:0}.split-pane{height:auto;overflow:visible}.layout{grid-template-columns:1fr;margin:20px auto;padding:0 14px}.sidebar{position:static;max-height:250px}.sidebar a{display:inline-block;margin:2px}main{padding:26px 22px}h1{font-size:28px}h2{font-size:24px}.topbar{padding:12px 16px;flex-wrap:wrap}.brand{font-size:14px}body{font-size:17px}table{min-width:560px}}
+@media print{@page{size:A4;margin:16mm}body{background:#fff;font-size:10.5pt;line-height:1.65}.topbar,.sidebar,.code-tools,#copy-status{display:none!important}.layout{display:block;margin:0;padding:0;max-width:none}main{padding:0;border:0;border-radius:0}h1{font-size:22pt}h2{font-size:16pt;margin-top:22pt;padding-top:12pt;break-after:avoid}h3,h4{font-size:12pt;break-after:avoid}.code-card{break-inside:avoid}.code-card pre{max-height:none;overflow:visible;font-size:10pt;line-height:1.6;padding:10pt}.table-wrap{overflow:visible}table{min-width:0;font-size:9pt;line-height:1.5}tr{break-inside:avoid}th,td{padding:6pt}a{color:inherit}img{max-height:160mm;object-fit:contain;break-inside:avoid}details{padding:8pt}.split{display:block;height:auto}.split-pane{height:auto;overflow:visible;border:0;padding:0}}
 </style></head><body><header class="topbar"><div class="brand">林口康橋國際學校｜規格文件班</div><div class="top-links"><a href="#unit1">單元一</a><a href="#unit3">單元三 追問</a><a href="#unit5">單元五 流程圖</a><a href="#unit6">單元六 交付</a><a href="#checklist">檢核表</a><a href="02_%E7%B7%B4%E7%BF%92%E8%B3%87%E6%96%99/04_%E8%A8%AD%E5%82%99%E5%A0%B1%E4%BF%AE_Excel%E6%B5%81%E7%A8%8B%E8%A1%A8.xlsx" download>下載 Excel 公版</a><a href="03_%E6%88%91%E7%9A%84%E8%AA%B2%E5%A0%82%E7%B4%80%E9%8C%84.txt" download>下載課堂紀錄</a><button type="button" id="print-guide">列印／存成 PDF</button></div></header><div class="layout"><nav class="sidebar" aria-label="章節"><strong>選一個章節閱讀</strong><label for="chapter-search">篩選章節標題</label><input id="chapter-search" type="search" placeholder="例如：流程圖、驗收" autocomplete="off"><p class="nav-help">搜尋全文請按 Ctrl+F</p><a href="#section-1" data-topic="上課前先準備">上課前先準備</a><a href="#section-2" data-topic="今天的課程安排">今天的課程安排</a><a href="#section-3" data-topic="開場：好規格的標準">開場：好規格的標準</a><a href="#section-4" data-topic="單元一：用 5W1H 看懂一份規格">單元一：用 5W1H 看懂一份規格</a><a href="#section-5" data-topic="單元二：把內容寫好">單元二：把內容寫好</a><a href="#section-6" data-topic="單元三：跟 AI 開需求">單元三：跟 AI 開需求</a><a href="#section-7" data-topic="單元四：照範本生成，用檢核表檢查">單元四：照範本生成，用檢核表檢查</a><a href="#section-8" data-topic="單元五：畫出好的流程圖">單元五：畫出好的流程圖</a><a href="#section-9" data-topic="單元六：驗收、待確認與交付">單元六：驗收、待確認與交付</a><a href="#section-10" data-topic="單元七：換自己的業務">單元七：換自己的業務</a><a href="#section-11" data-topic="交付前最後檢查">交付前最後檢查</a><a href="#section-12" data-topic="附錄 A：規格檢核表">附錄 A：規格檢核表</a><a href="#section-13" data-topic="附錄 B：Markdown 暖身（課前自學）">附錄 B：Markdown 暖身（課前自學）</a><a href="#section-14" data-topic="附錄 C：課後怎麼繼續">附錄 C：課後怎麼繼續</a></nav><main id="main"><div class="page-note">課堂依七個單元進行。指令與原始資料都可按「複製此段」；需要紙本時按右上角「列印／存成 PDF」，展開的內容會一起印出。</div><h1>規格文件班學員講義：寫出工程師與 AI 都能接手的需求規格</h1>
 <p>林口康橋國際學校｜教材日期 2026-11-30｜約兩小時，中間休息一次。</p>
 <p><a href="https://kcislk-digital-development-center.github.io/AI-Training-Spec-Level/" target="_blank" rel="noopener noreferrer">開啟規格文件班線上講義</a></p>
@@ -215,64 +218,222 @@ details{border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin
 <details>
 <summary>參考答案（做完再打開）</summary>
 
+<div class="answer-card">
+
+<p><strong>第 1 題｜WHY 為什麼要做</strong></p>
+<p class="answer-q">規格有沒有寫「現在遇到什麼問題」？（看第 1 節）</p>
+
 <div class="table-wrap"><table>
 <thead>
 <tr>
-<th>題</th>
-<th>答案</th>
-<th>為什麼</th>
-<th>該怎麼改</th>
+<th></th>
+<th></th>
 </tr>
 </thead>
 <tbody><tr>
-<td>1 WHY</td>
+<td>正確答案</td>
 <td>B. 沒有，只寫了想達成的目標</td>
-<td>只寫「提升效率 50%」，沒寫現在怎麼報修、卡在哪裡。</td>
-<td>先寫 1.1 現況與問題，再寫 1.2 目的。</td>
 </tr>
 <tr>
-<td>2 WHAT</td>
-<td>A. 沒有，每一項都寫成要做</td>
-<td>採購、付款、LINE 通知都寫成要做，看不出範圍的邊界。</td>
-<td>寫出「本次不包含」並附依據；還不確定的列 Q。</td>
+<td>為什麼</td>
+<td>只寫「提升報修處理效率 50%」，沒寫現在怎麼報修、卡在哪裡。工程師不知道要解決什麼問題。</td>
 </tr>
 <tr>
-<td>3 WHO</td>
-<td>B. 每個人都看得到別人的報修單，也沒寫沒權限的人來操作會怎樣</td>
-<td>「查詢所有案件」等於每個人都看得到別人的單；也沒寫沒權限時會怎樣。</td>
-<td>分開寫看得到什麼、能做什麼，以及沒權限時的結果。</td>
-</tr>
-<tr>
-<td>4 誰能結案</td>
-<td>A、B、C 都有：維修人員點選「結案」、管理者代為確認結案、3 個工作天沒人提出異議自動視為確認</td>
-<td>三種結案方式互相矛盾，而且都沒有讓提單人確認修好了沒。</td>
-<td>決定唯一的確認者；沒有依據的自動確認刪除。</td>
-</tr>
-<tr>
-<td>5 WHEN</td>
-<td>A. 有，「已完成」和「結案」看不出差在哪</td>
-<td>「已完成」和「結案」是一個狀態還是兩個？工程師只能猜。</td>
-<td>用 1.4 用詞表固定狀態名稱，再寫 4.1 狀態表。</td>
-</tr>
-<tr>
-<td>6 數字來源</td>
-<td>A、B、C、D 全部找不到來源：效率提升 50%、照片 10 MB 最多 3 張、3 個工作天、500 人同時上線與資料保存 5 年</td>
-<td>這些數字都沒有人說過，是 AI 自己補的。</td>
-<td>刪掉數字，改列 Q，寫要問誰。</td>
-</tr>
-<tr>
-<td>7 HOW</td>
-<td>A. 不能，看不出前提、操作，也看不出做完應該看到什麼</td>
-<td>「功能正常」沒辦法判斷做對沒有。</td>
-<td>驗收寫三段：前提、操作、看得到的結果。</td>
-</tr>
-<tr>
-<td>8 全篇</td>
-<td>B. 不行，整份沒有任何待確認，照片限制、名單、保存期限都沒人確認過</td>
-<td>沒有任何待確認，未知被當成已決定。</td>
-<td>文件狀態寫「草稿」；答不出來的都列到第 8 節。</td>
+<td>應該怎麼改</td>
+<td>先寫 1.1 現況與問題，例如「現在用訊息報修，提單人不知道有沒有人接手」；再寫 1.2 目的。</td>
 </tr>
 </tbody></table></div>
+</div>
+
+<div class="answer-card">
+
+<p><strong>第 2 題｜WHAT 要做什麼</strong></p>
+<p class="answer-q">規格有沒有寫「這次不做什麼」？（看第 2 節）</p>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>正確答案</td>
+<td>A. 沒有，每一項都寫成要做</td>
+</tr>
+<tr>
+<td>為什麼</td>
+<td>採購、付款、LINE 與 Email 通知都寫成要做，看不出這次的範圍到哪裡，很容易越做越大。</td>
+</tr>
+<tr>
+<td>應該怎麼改</td>
+<td>在 1.3 寫出「本次包含」與「本次不包含」，不包含的附上依據；還不確定的列成 Q。</td>
+</tr>
+</tbody></table></div>
+</div>
+
+<div class="answer-card">
+
+<p><strong>第 3 題｜WHO 誰來用</strong></p>
+<p class="answer-q">「一般教職員：查詢所有報修案件」，這樣寫有什麼問題？（看第 3 節）</p>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>正確答案</td>
+<td>B. 每個人都看得到別人的報修單，也沒寫沒權限的人來操作會怎樣</td>
+</tr>
+<tr>
+<td>為什麼</td>
+<td>權限給得太大，而且只寫了「能做什麼」，沒寫「不能做時會怎樣」。</td>
+</tr>
+<tr>
+<td>應該怎麼改</td>
+<td>分開寫每個角色看得到什麼、能做什麼；例如提單人只看自己的單，看別人的單時不顯示明細、不能改狀態。</td>
+</tr>
+</tbody></table></div>
+</div>
+
+<div class="answer-card">
+
+<p><strong>第 4 題｜誰能結案（複選）</strong></p>
+<p class="answer-q">規格裡寫到哪些方式可以讓案件結案？（看第 2、3、4 節）</p>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>正確答案</td>
+<td>A、B、C 都有：維修人員點選「結案」、管理者代為確認結案、3 個工作天沒人提出異議自動視為確認</td>
+</tr>
+<tr>
+<td>為什麼</td>
+<td>三種結案方式互相矛盾，而且沒有一種讓提單人確認東西真的修好了。</td>
+</tr>
+<tr>
+<td>應該怎麼改</td>
+<td>決定唯一的確認者，例如「承辦送出結果後進待確認，由提單人確認修好才結案」；沒有依據的自動確認刪除。</td>
+</tr>
+</tbody></table></div>
+</div>
+
+<div class="answer-card">
+
+<p><strong>第 5 題｜WHEN 什麼時候</strong></p>
+<p class="answer-q">「提單人可隨時取消」，這樣寫有什麼問題？（看第 2 節「取消報修」）</p>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>正確答案</td>
+<td>A. 沒寫在什麼時候才能取消：維修人員已經在修了，也能取消嗎？</td>
+</tr>
+<tr>
+<td>為什麼</td>
+<td>「隨時」沒有交代時機。維修人員可能已經到現場、換了零件，提單人才按取消，工作白做；取消後案件又被刪除，連做過什麼都查不到。</td>
+</tr>
+<tr>
+<td>應該怎麼改</td>
+<td>寫出流程走到哪一步才能做，例如「提單人只能在『待指派』時取消；進入『處理中』後不能取消，狀態不變」，並寫進 4.1 狀態表；取消後保留紀錄，不刪除。</td>
+</tr>
+</tbody></table></div>
+</div>
+
+<div class="answer-card">
+
+<p><strong>第 6 題｜數字有沒有來源（複選）</strong></p>
+<p class="answer-q">下面這些數字，哪些在規格裡找不到來源？（看全篇）</p>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>正確答案</td>
+<td>A、B、C、D 全部找不到來源：效率提升 50%、照片 10 MB 最多 3 張、3 個工作天、500 人同時上線與資料保存 5 年</td>
+</tr>
+<tr>
+<td>為什麼</td>
+<td>這些數字沒有人說過，是 AI 為了讓規格看起來完整自己補的。工程師會照著做，做錯了也不知道。</td>
+</tr>
+<tr>
+<td>應該怎麼改</td>
+<td>刪掉沒有來源的數字，改列 Q，寫要問誰，例如「照片的格式、大小、張數上限？問設備業務與工程師」。</td>
+</tr>
+</tbody></table></div>
+</div>
+
+<div class="answer-card">
+
+<p><strong>第 7 題｜HOW 怎麼運作</strong></p>
+<p class="answer-q">「系統功能正常運作，權限設定正確」，能拿來驗收嗎？（看第 6 節）</p>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>正確答案</td>
+<td>A. 不能，看不出前提、操作，也看不出做完應該看到什麼</td>
+</tr>
+<tr>
+<td>為什麼</td>
+<td>「正常」「正確」每個人認定不同，驗收時會各說各話。</td>
+</tr>
+<tr>
+<td>應該怎麼改</td>
+<td>驗收寫三段：前提、操作、看得到的結果。例如「報修單在待確認，提單人選仍有問題並填原因，報修單回到處理中、由原承辦繼續」。</td>
+</tr>
+</tbody></table></div>
+</div>
+
+<div class="answer-card">
+
+<p><strong>第 8 題｜答不出來的事</strong></p>
+<p class="answer-q">文件寫「需求已確認，可直接開發」「已完整涵蓋所有需求」，可以相信嗎？（看文件狀態與第 7 節）</p>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>正確答案</td>
+<td>B. 不行，整份沒有任何待確認，照片限制、名單、保存期限都沒人確認過</td>
+</tr>
+<tr>
+<td>為什麼</td>
+<td>整份規格沒有一個待確認，等於把還沒決定的事當成已經決定。</td>
+</tr>
+<tr>
+<td>應該怎麼改</td>
+<td>文件狀態寫「草稿」；把答不出來的都列到第 8 節待確認，寫要問誰、未回答前怎麼做。</td>
+</tr>
+</tbody></table></div>
+</div>
+
 <p>這份規格的問題分兩種：<strong>內容缺了</strong>，用 5W1H 一題一題問就找得到**；寫法不清楚**，例如「維修人員」「已完成」「系統功能正常」，下一個單元學怎麼寫。</p>
 </details>
 

@@ -476,7 +476,7 @@ details{border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin
 </tr>
 <tr>
 <td>6</td>
-<td>不知道就寫 Q：問題、問誰、影響哪裡。</td>
+<td>不知道就寫 Q：問題、問誰、影響哪裡、未回答前怎麼做。</td>
 <td>未知被當成已決定，或被 AI 自己補一個答案。</td>
 </tr>
 </tbody></table></div>
@@ -487,11 +487,30 @@ details{border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin
 <p><strong>做法</strong>：在文件開頭放一張「本文件用詞」表，列出角色、單據與狀態的名字，全篇照用。狀態名稱尤其要固定，因為工程師會直接拿它當系統裡的狀態值。</p>
 <h3>第 2 招：規則寫成「條件 → 誰 → 做什麼 → 結果」</h3>
 <p><strong>不好</strong>：處理完就結案。</p>
-<p><strong>好</strong>：報修單在「處理中」時（條件），被指定的承辦（誰）送出處理結果（做什麼），狀態改為「待確認」（結果）；提單人確認修好後，狀態才改為「已結案」。</p>
-<p><strong>做法</strong>：每條規則給一個編號（R01、R02……），一條只講一件事。寫完念一遍：什麼時候？誰？做什麼？結果是什麼？四個問題都答得出來才算寫完。</p>
+<p><strong>好</strong>：寫成規格裡規則表的一列：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>編號</th>
+<th>條件</th>
+<th>誰、做什麼</th>
+<th>結果</th>
+<th>不符合或不允許時</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>R03</td>
+<td>報修單在「處理中」</td>
+<td>被指定的承辦送出處理結果</td>
+<td>狀態改為「待確認」，由提單人確認</td>
+<td>結果空白：提示補填，留在「處理中」</td>
+</tr>
+</tbody></table></div>
+<p><strong>做法</strong>：每條規則給一個編號（R01、R02……），一條只講一件事。寫完念一遍：什麼時候？誰？做什麼？結果是什麼？做不成時怎樣？五個問題都答得出來才算寫完。做不成的情況寫在同一條規則的最後一欄，不要另開一條。</p>
+<p>這也就是單元一說的「縮小版 5W1H」：條件是 WHEN，誰是 WHO，做什麼是 WHAT，結果與做不成時是 HOW。</p>
 <h3>第 3 招：換掉模糊詞，數字要有來源</h3>
 <p><strong>不好</strong>：相關人員應盡快處理報修，必要時通知主管。</p>
-<p><strong>好</strong>：管理者在「待指派」時指定一位承辦。處理時限還沒決定，列成 Q。本次不串接通知（S02 F08）。</p>
+<p><strong>好</strong>：管理者在「待指派」時指定一位承辦。處理時限還沒決定，列成 Q。本次不串接通知（訪談時已說明不做）。</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -553,7 +572,7 @@ details{border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin
 </tr>
 </tbody></table></div>
 <p><strong>做法</strong>：每個驗收案例都要能讓一個沒參加討論的人照著做一次，並判斷做對了沒有。至少寫三種：正常完成、例外（退回或缺件）、權限邊界（沒權限的人來操作）。三段式也是工程師與 AI 開發工具寫測試的格式：前提＝Given、操作＝When、結果＝Then。</p>
-<h3>第 6 招：不知道就寫 Q：問題、問誰、影響哪裡</h3>
+<h3>第 6 招：不知道就寫 Q：問題、問誰、影響哪裡、未回答前怎麼做</h3>
 <p><strong>不好</strong>：照片每張 10 MB 以內，最多 3 張。（沒有人說過）</p>
 <p><strong>好：</strong></p>
 <div class="table-wrap"><table>
@@ -563,6 +582,7 @@ details{border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin
 <th>問題</th>
 <th>問誰</th>
 <th>影響哪裡</th>
+<th>未回答前怎麼做</th>
 </tr>
 </thead>
 <tbody><tr>
@@ -570,15 +590,16 @@ details{border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin
 <td>照片的格式、大小、張數上限？上傳失敗怎麼辦？</td>
 <td>設備業務、工程師</td>
 <td>照片欄位、錯誤提示、驗收</td>
+<td>先不做照片上傳；不附照片也能成立報修單。</td>
 </tr>
 </tbody></table></div>
-<p><strong>做法</strong>：不知道不丟臉，假裝知道才危險。Q 要寫成一個能回答的具體問題，寫出要問誰、會影響哪些規則或驗收。交出去之前，再替每個 Q 補上「未回答前怎麼做」：先不做、暫定的做法，或不在本次範圍。AI 提出的建議答案，標「AI 建議，待業務確認」，放進 Q，不要寫進規則。</p>
+<p><strong>做法</strong>：不知道不丟臉，假裝知道才危險。Q 要寫成一個能回答的具體問題，寫出要問誰、會影響哪些規則或驗收，以及「未回答前怎麼做」：先不做、暫定的做法，或不在本次範圍。接手的工程師或 AI 開發工具會照這一欄做，不用自己猜。AI 提出的建議答案，標「AI 建議，待業務確認」，放進 Q，不要寫進規則。</p>
 <p><a id="rewrite"></a></p>
 <h3>動手：改寫練習</h3>
 <p>下面四句都來自真實常見的寫法。挑兩句，用六招改寫，並在句末寫你用了第幾招。改不下去的地方，就寫成 Q。</p>
 <ol>
 <li>報修單送出後，相關人員會盡快處理。</li>
-<li>同仁可以取消報修。</li>
+<li>承辦處理後，提單人要盡快確認。</li>
 <li>系統要能正確處理退回。</li>
 <li>維修人員處理完畢後，案件即完成。</li>
 </ol>
@@ -621,8 +642,8 @@ details{border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin
 </tr>
 <tr>
 <td>2</td>
-<td>提單人只能在「待指派」時取消自己的報修單，狀態改為「已取消」，報修單保留可查詢。「處理中」之後嘗試取消：不允許，狀態與紀錄不變。</td>
-<td>1、2、4</td>
+<td>承辦送出處理結果後，報修單改為「待確認」，由提單人選「修好了」或「仍有問題」。提單人要在多久內確認還沒決定，列 Q：「提單人要在多久內確認？過了期限怎麼辦？問設備業務。影響：流程、驗收。未回答前怎麼做：先不做，沒人確認就停在待確認。」</td>
+<td>2、3、6</td>
 </tr>
 <tr>
 <td>3</td>
@@ -1669,7 +1690,7 @@ T09 沒有提供伺服器、資料庫或網路證據。可以記錄現象與轉�
 <li><input type="checkbox"> <strong>3 沒有模糊詞</strong>：沒有「相關人員」「盡快」「適當」「必要時」「等」；數字都有來源。</li>
 <li><input type="checkbox"> <strong>4 寫出不可以時</strong>：權限與欄位都寫了不允許或填錯時的結果。</li>
 <li><input type="checkbox"> <strong>5 驗收三段</strong>：前提、操作、看得到的結果。</li>
-<li><input type="checkbox"> <strong>6 不知道寫 Q</strong>：問題、問誰、影響哪裡。</li>
+<li><input type="checkbox"> <strong>6 不知道寫 Q</strong>：問題、問誰、影響哪裡、未回答前怎麼做。</li>
 </ul>
 <h3>D 流程圖六原則</h3>
 <ul>

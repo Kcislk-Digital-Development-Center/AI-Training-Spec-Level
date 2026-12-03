@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><title>一句話規格：找毛病練習</title><style>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><title>單元一練習：用 5W1H 檢查一份規格</title><style>
 :root{color-scheme:light;--ink:#242238;--muted:#5d5a72;--accent:#6250A3;--navy:#2f2a52;--line:#e0dcec;--paper:#fff;--wash:#f4f3f9;--soft:#efecf8}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--wash);color:var(--ink);font-family:"Microsoft JhengHei","PingFang TC",system-ui,sans-serif;font-size:18px;line-height:1.85}
 .topbar{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff;padding:13px 30px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-size:16px;font-weight:700;letter-spacing:.03em}.topbar a{color:#fff}.topbar button{background:#fff;color:var(--navy);border:0}.top-links{display:flex;align-items:center;gap:15px;font-size:14px;flex-wrap:wrap}
@@ -11,37 +11,35 @@ button{font-family:inherit;font-size:15px;font-weight:700;padding:9px 16px;borde
 details{border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:16px 0;background:#fcfbfe}details summary{cursor:pointer;font-weight:700;color:var(--navy)}.source-card{border-color:#cdc5e6}.button-link{display:inline-block;background:var(--accent);color:#fff;padding:10px 20px;border-radius:8px;text-decoration:none;font-weight:700}.button-link:hover{filter:brightness(.95)}.excel-card{border:1px solid #cdc5e6;border-radius:14px;padding:18px 22px;margin:20px 0;background:#fcfbfe}.excel-note{font-size:16px;color:var(--muted)}.excel-table th,.excel-table td{min-width:120px;font-size:15px}.excel-table td{height:56px}.page-note{border:1px solid #d6cfee;background:#f6f3fd;border-radius:12px;padding:15px 20px;font-size:16px}.footer{font-size:14px;color:var(--muted);margin-top:40px;border-top:1px solid var(--line);padding-top:18px}#copy-status{position:fixed;bottom:20px;right:20px;z-index:10;background:var(--navy);color:#fff;max-width:min(440px,90vw);padding:12px 18px;border-radius:10px;box-shadow:0 6px 20px #2f2a5226}#copy-status:empty{display:none}
 @media(max-width:980px){.layout{grid-template-columns:1fr;margin:20px auto;padding:0 14px}.sidebar{position:static;max-height:250px}.sidebar a{display:inline-block;margin:2px}main{padding:26px 22px}h1{font-size:28px}h2{font-size:24px}.topbar{padding:12px 16px;flex-wrap:wrap}.brand{font-size:14px}body{font-size:17px}table{min-width:560px}}
 @media print{@page{size:A4;margin:16mm}body{background:#fff;font-size:10.5pt;line-height:1.65}.topbar,.sidebar,.code-tools,#copy-status{display:none!important}.layout{display:block;margin:0;padding:0;max-width:none}main{padding:0;border:0;border-radius:0}h1{font-size:22pt}h2{font-size:16pt;margin-top:22pt;padding-top:12pt;break-after:avoid}h3,h4{font-size:12pt;break-after:avoid}.code-card{break-inside:avoid}.code-card pre{max-height:none;overflow:visible;font-size:10pt;line-height:1.6;padding:10pt}.table-wrap{overflow:visible}table{min-width:0;font-size:9pt;line-height:1.5}tr{break-inside:avoid}th,td{padding:6pt}a{color:inherit}img{max-height:160mm;object-fit:contain;break-inside:avoid}details{padding:8pt}}
-</style></head><body><header class="topbar"><div class="brand">林口康橋國際學校｜規格文件班</div><div class="top-links"><a href="../01_%E5%AD%B8%E5%93%A1%E8%AC%9B%E7%BE%A9%E8%88%87%E5%AF%A6%E4%BD%9C%E6%8C%87%E5%8D%97.html">學員講義</a><a href="01_%E8%A8%AD%E5%82%99%E5%A0%B1%E4%BF%AE_%E5%8E%9F%E5%A7%8B%E8%B3%87%E6%96%99.html">原始資料</a><a href="../01_%E5%AD%B8%E5%93%A1%E8%AC%9B%E7%BE%A9%E8%88%87%E5%AF%A6%E4%BD%9C%E6%8C%87%E5%8D%97.html#checklist">檢核表</a><button type="button" id="print-guide">列印／存成 PDF</button></div></header><div class="layout"><nav class="sidebar" aria-label="章節"><strong>選一個章節閱讀</strong><label for="chapter-search">篩選章節標題</label><input id="chapter-search" type="search" placeholder="例如：流程圖、驗收" autocomplete="off"><p class="nav-help">搜尋全文請按 Ctrl+F</p><a href="#section-1" data-topic="設備報修系統需求規格書">設備報修系統需求規格書</a></nav><main id="main"><div class="page-note">練習資料。由同名 Markdown 產生；Markdown 原稿可用 MarkText 開啟，或按「複製此段」貼給 AI。</div><h1>一句話規格：找毛病練習</h1>
-<p>下面這份規格，模擬只對 AI 說一句話時常見的產出：</p>
+</style></head><body><header class="topbar"><div class="brand">林口康橋國際學校｜規格文件班</div><div class="top-links"><a href="../01_%E5%AD%B8%E5%93%A1%E8%AC%9B%E7%BE%A9%E8%88%87%E5%AF%A6%E4%BD%9C%E6%8C%87%E5%8D%97.html">學員講義</a><a href="01_%E8%A8%AD%E5%82%99%E5%A0%B1%E4%BF%AE_%E5%8E%9F%E5%A7%8B%E8%B3%87%E6%96%99.html">原始資料</a><a href="../01_%E5%AD%B8%E5%93%A1%E8%AC%9B%E7%BE%A9%E8%88%87%E5%AF%A6%E4%BD%9C%E6%8C%87%E5%8D%97.html#checklist">檢核表</a><button type="button" id="print-guide">列印／存成 PDF</button></div></header><div class="layout"><nav class="sidebar" aria-label="章節"><strong>選一個章節閱讀</strong><label for="chapter-search">篩選章節標題</label><input id="chapter-search" type="search" placeholder="例如：流程圖、驗收" autocomplete="off"><p class="nav-help">搜尋全文請按 Ctrl+F</p><a href="#section-1" data-topic="設備報修系統需求規格書">設備報修系統需求規格書</a><a href="#section-2" data-topic="8 題勾選">8 題勾選</a><a href="#section-3" data-topic="對答案">對答案</a></nav><main id="main"><div class="page-note">練習資料。由同名 Markdown 產生；Markdown 原稿可用 MarkText 開啟，或按「複製此段」貼給 AI。</div><h1>單元一練習：用 5W1H 檢查一份規格</h1>
+<p>有位同仁只對 AI 說了一句話：</p>
 <blockquote>
 <p>幫我寫一份設備報修系統的需求規格。</p>
 </blockquote>
-<p>這是講師依常見情況編寫的教學範例，不是實際模型輸出的紀錄；你自己問 AI，得到的內容可能不同。內容刻意保留常見毛病，<strong>不能當成正確規格或校內現行制度</strong>。</p>
-<p><strong>怎麼練習：</strong></p>
+<p>AI 交出下面這份規格。它看起來很完整、語氣很肯定，但真的能交給工程師開發嗎？請先讀完，再回答後面的 8 題。</p>
+<p>這是講師依常見情況編寫的教學範例，不是實際模型輸出的紀錄。內容刻意保留常見問題，<strong>不能當成正確規格或校內現行制度</strong>。</p>
+<p><strong>怎麼做：</strong></p>
 <ol>
-<li>拿出 <a href="../01_%E5%AD%B8%E5%93%A1%E8%AC%9B%E7%BE%A9%E8%88%87%E5%AF%A6%E4%BD%9C%E6%8C%87%E5%8D%97.html#checklist">規格檢核表</a>（講義附錄 A），先用 A 段（全篇三個毛病），再用 B 段的 5W1H（WHY、WHAT、WHO、WHEN、WHERE、HOW）逐題對照下面的規格。</li>
-<li>至少找出三個問題，記在檢核表最後的表格：原句或位置、缺哪個 W、要補寫、列 Q 或刪除。</li>
-<li>先只靠檢核表判斷「有沒有寫、有沒有來源、寫得能不能判斷」。之後拿到設備報修原始資料，再回頭確認哪些內容其實寫錯了。</li>
+<li>先把規格從頭讀一遍，大約一頁。</li>
+<li>回答 8 題。每題都寫了「看哪裡」，到那一節找答案，在你選的方框裡打勾。</li>
+<li>答案寫在<a href="../03_%E6%88%91%E7%9A%84%E8%AA%B2%E5%A0%82%E7%B4%80%E9%8C%84.txt">課堂紀錄</a>；全部做完，再打開本頁最下面的<a href="#answers">對答案</a>。</li>
 </ol>
+<p>現在還不用讀設備報修的原始資料，只要判斷規格<strong>有沒有寫、有沒有來源、寫得能不能判斷</strong>。</p>
 <hr>
 <h2 id="section-1">設備報修系統需求規格書</h2>
-<p>文件版本：v1.0（正式版）</p>
-<p>文件狀態：需求已確認</p>
-<h3>1. 專案概述</h3>
-<h4>1.1 背景</h4>
-<p>本校現行報修系統操作不便，案件進度不透明。本專案將現有系統升級為新一代線上設備報修平台，提供教職員便利的報修服務。</p>
-<h4>1.2 目標</h4>
+<p>文件狀態：需求已確認，可直接開發</p>
+<h3>1. 目標</h3>
+<p>提升報修處理效率 50%，讓報修流程全面數位化。</p>
+<h3>2. 功能</h3>
 <ul>
-<li>提升報修處理效率 50%。</li>
-<li>讓報修流程全面數位化，案件進度即時可查。</li>
+<li><strong>線上報修</strong>：填寫地點、設備類別、問題描述與照片。照片必填，單張 10 MB 以下，最多 3 張。</li>
+<li><strong>自動派工</strong>：系統依設備類別，自動指派維修人員。</li>
+<li><strong>維修處理</strong>：維修人員修好後點選「結案」，案件狀態改為「已完成」。</li>
+<li><strong>取消報修</strong>：提單人可隨時取消，取消後案件自系統刪除。</li>
+<li><strong>採購與付款</strong>：維修零件的採購申請與費用核銷。</li>
+<li><strong>通知</strong>：用 LINE 與 Email 即時通知相關人員。</li>
 </ul>
-<h4>1.3 系統範圍</h4>
-<ul>
-<li>線上報修、派工、維修處理與結案。</li>
-<li>維修零件採購申請與維修費用核銷付款。</li>
-<li>LINE 與 Email 即時通知。</li>
-</ul>
-<h3>2. 使用者角色</h3>
+<h3>3. 使用者</h3>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -51,80 +49,147 @@ details{border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin
 </thead>
 <tbody><tr>
 <td>一般教職員</td>
-<td>可提交報修，並查詢所有報修案件的處理進度。</td>
+<td>提交報修，查詢所有報修案件。</td>
 </tr>
 <tr>
 <td>維修人員</td>
-<td>處理被派工的報修，填寫處理結果並結案。</td>
+<td>處理被派工的案件，填寫處理結果並結案。</td>
 </tr>
 <tr>
 <td>管理者</td>
 <td>系統管理、修改案件狀態，必要時可代為確認結案。</td>
 </tr>
 </tbody></table></div>
-<h3>3. 功能需求</h3>
-<h4>3.1 報修申請</h4>
+<h3>4. 流程</h3>
+<p>提交報修 → 自動派工 → 維修處理 → 已完成 → 結案</p>
+<p>結案後 3 個工作天內沒有提出異議，視為確認完成。</p>
+<h3>5. 系統環境</h3>
+<p>支援 500 人同時上線，報修資料保存 5 年。</p>
+<h3>6. 驗收標準</h3>
+<p>系統功能正常運作，權限設定正確。</p>
+<h3>7. 結語</h3>
+<p>本規格已完整涵蓋所有需求。</p>
+<hr>
+<h2 id="section-2">8 題勾選</h2>
+<p>每題選一個答案；第 4、6 題可以複選。</p>
+<p><strong>第 1 題｜WHY 為什麼要做</strong>（看第 1 節）
+規格有沒有寫「現在遇到什麼問題」？</p>
+<ul>
+<li><input type="checkbox"> A. 有，寫得很清楚</li>
+<li><input type="checkbox"> B. 沒有，只寫了想達成的目標</li>
+</ul>
+<p><strong>第 2 題｜WHAT 要做什麼</strong>（看第 2 節）
+規格有沒有寫「這次不做什麼」？</p>
+<ul>
+<li><input type="checkbox"> A. 沒有，每一項都寫成要做</li>
+<li><input type="checkbox"> B. 有</li>
+</ul>
+<p><strong>第 3 題｜WHO 誰來用</strong>（看第 3 節）
+「一般教職員：查詢所有報修案件」，這樣寫有什麼問題？</p>
+<ul>
+<li><input type="checkbox"> A. 沒問題，大家都查得到比較方便</li>
+<li><input type="checkbox"> B. 每個人都看得到別人的報修單，也沒寫沒權限的人來操作會怎樣</li>
+</ul>
+<p><strong>第 4 題｜誰能結案</strong>（看第 2、3、4 節，可複選）
+規格裡寫到哪些方式可以讓案件結案？</p>
+<ul>
+<li><input type="checkbox"> A. 維修人員點選「結案」</li>
+<li><input type="checkbox"> B. 管理者代為確認結案</li>
+<li><input type="checkbox"> C. 3 個工作天沒人提出異議，自動視為確認</li>
+</ul>
+<p><strong>第 5 題｜WHEN 什麼時候</strong>（看第 2、4 節）
+流程裡的狀態名稱，有沒有同一件事用了兩個名字？</p>
+<ul>
+<li><input type="checkbox"> A. 有，「已完成」和「結案」看不出差在哪</li>
+<li><input type="checkbox"> B. 沒有，名稱都一致</li>
+</ul>
+<p><strong>第 6 題｜數字有沒有來源</strong>（看全篇，可複選）
+下面這些數字，哪些在規格裡找不到來源？</p>
+<ul>
+<li><input type="checkbox"> A. 效率提升 50%</li>
+<li><input type="checkbox"> B. 照片 10 MB、最多 3 張</li>
+<li><input type="checkbox"> C. 3 個工作天</li>
+<li><input type="checkbox"> D. 500 人同時上線、資料保存 5 年</li>
+</ul>
+<p><strong>第 7 題｜HOW 怎麼運作</strong>（看第 6 節）
+「系統功能正常運作，權限設定正確」，能拿來驗收嗎？</p>
+<ul>
+<li><input type="checkbox"> A. 不能，看不出前提、操作，也看不出做完應該看到什麼</li>
+<li><input type="checkbox"> B. 能</li>
+</ul>
+<p><strong>第 8 題｜答不出來的事</strong>（看文件狀態與第 7 節）
+文件寫「需求已確認，可直接開發」「已完整涵蓋所有需求」，可以相信嗎？</p>
+<ul>
+<li><input type="checkbox"> A. 可以，AI 已經寫得很完整</li>
+<li><input type="checkbox"> B. 不行，整份沒有任何待確認，照片限制、名單、保存期限都沒人確認過</li>
+</ul>
+<hr>
+<p><a id="answers"></a></p>
+<h2 id="section-3">對答案</h2>
+<p>8 題都作答後，再點開下面的答案。對完後在課堂紀錄寫下答對幾題，以及這份規格最缺哪一個 W。</p>
+<details>
+<summary>點這裡看答案</summary>
+
 <div class="table-wrap"><table>
 <thead>
 <tr>
-<th>欄位</th>
-<th>類型</th>
-<th>必填</th>
-<th>說明</th>
+<th>題</th>
+<th>答案</th>
+<th>為什麼</th>
+<th>該怎麼改</th>
 </tr>
 </thead>
 <tbody><tr>
-<td>報修地點</td>
-<td>文字</td>
-<td>是</td>
-<td>教室或場所名稱。</td>
+<td>1 WHY</td>
+<td>B. 沒有，只寫了想達成的目標</td>
+<td>只寫「提升效率 50%」，沒寫現在怎麼報修、卡在哪裡。</td>
+<td>先寫 1.1 現況與問題，再寫 1.2 目的。</td>
 </tr>
 <tr>
-<td>設備類別</td>
-<td>下拉選單</td>
-<td>是</td>
-<td>投影機、電腦、冷氣、其他。</td>
+<td>2 WHAT</td>
+<td>A. 沒有，每一項都寫成要做</td>
+<td>採購、付款、LINE 通知都寫成要做，看不出這次的範圍到哪裡。</td>
+<td>寫出「本次不包含」並附依據；還不確定的列 Q。</td>
 </tr>
 <tr>
-<td>問題描述</td>
-<td>文字</td>
-<td>是</td>
-<td>至少 10 個字。</td>
+<td>3 WHO</td>
+<td>B. 每個人都看得到別人的報修單，也沒寫沒權限的人來操作會怎樣</td>
+<td>「查詢所有案件」等於每個人都看得到別人的單；也沒寫沒權限時會怎樣。</td>
+<td>分開寫看得到什麼、能做什麼，以及沒權限時的結果。</td>
 </tr>
 <tr>
-<td>照片</td>
-<td>圖片</td>
-<td>是</td>
-<td>JPG 或 PNG，單張 10 MB 以下，最多 3 張。</td>
+<td>4 誰能結案</td>
+<td>A、B、C 都有：維修人員點選「結案」、管理者代為確認結案、3 個工作天沒人提出異議自動視為確認</td>
+<td>三種結案方式互相矛盾，而且都沒有讓提單人確認修好了沒。</td>
+<td>決定唯一的確認者；沒有依據的自動確認刪除。</td>
+</tr>
+<tr>
+<td>5 WHEN</td>
+<td>A. 有，「已完成」和「結案」看不出差在哪</td>
+<td>「已完成」和「結案」是一個狀態還是兩個？工程師只能猜。</td>
+<td>用 1.4 用詞表固定狀態名稱，再寫 4.1 狀態表。</td>
+</tr>
+<tr>
+<td>6 數字來源</td>
+<td>A、B、C、D 全部找不到來源：效率提升 50%、照片 10 MB 最多 3 張、3 個工作天、500 人同時上線與資料保存 5 年</td>
+<td>這四組數字都沒有人說過，是 AI 自己補的。</td>
+<td>刪掉數字，改列 Q，寫要問誰。</td>
+</tr>
+<tr>
+<td>7 HOW</td>
+<td>A. 不能，看不出前提、操作，也看不出做完應該看到什麼</td>
+<td>「功能正常」沒辦法判斷做對沒有。</td>
+<td>驗收寫三段：前提、操作、看得到的結果。</td>
+</tr>
+<tr>
+<td>8 全篇</td>
+<td>B. 不行，整份沒有任何待確認，照片限制、名單、保存期限都沒人確認過</td>
+<td>整份沒有任何待確認，還沒決定的事被當成已決定。</td>
+<td>文件狀態寫「草稿」；答不出來的都列到第 8 節待確認。</td>
 </tr>
 </tbody></table></div>
-<p>必填欄位未填寫時，系統顯示錯誤訊息。報修送出後，案件狀態為「待處理」。</p>
-<h4>3.2 自動派工</h4>
-<p>系統依設備類別自動指派對應的維修人員，案件狀態改為「處理中」，並以 LINE 通知維修人員。</p>
-<h4>3.3 維修處理</h4>
-<p>維修人員完成維修後，填寫處理結果並點選「結案」，案件狀態改為「已完成」，系統自動通知提單人。維修人員可隨時修改處理結果。</p>
-<h4>3.4 取消報修</h4>
-<p>提單人可隨時取消報修，取消後案件自系統刪除。</p>
-<h4>3.5 滿意度確認</h4>
-<p>結案後，提單人可於 3 個工作天內提出異議並重新開啟案件；逾期未回應視為確認完成，案件狀態改為「結案」。</p>
-<h3>4. 作業流程</h3>
-<p>提交報修 → 自動派工 → 維修處理 → 已完成 → 結案</p>
-<h3>5. 非功能需求</h3>
-<ul>
-<li>系統回應時間 2 秒以內。</li>
-<li>系統可用率 99.9%。</li>
-<li>支援 500 人同時上線。</li>
-<li>報修資料保存 5 年。</li>
-</ul>
-<h3>6. 驗收標準</h3>
-<ul>
-<li>系統功能正常運作。</li>
-<li>權限設定正確。</li>
-<li>通知可正常發送。</li>
-<li>效能符合非功能需求。</li>
-</ul>
-<h3>7. 結語</h3>
-<p>本規格已完整涵蓋設備報修系統所有需求，可直接交付開發。</p>
+<p>這份規格的問題分兩種：<strong>內容缺了</strong>，用 5W1H 一題一題問就找得到**；寫法不清楚**，例如「維修人員」「已完成」「系統功能正常」，下一個單元學怎麼寫。</p>
+</details>
 <div class="footer">本網頁由 Markdown 原稿產生，無需安裝工具即可閱讀。案例與練習資料全為虛構；AI 協助整理，業務規則由人確認。</div></main></div><div id="copy-status" role="status" aria-live="polite"></div><script>
 const statusBox=document.getElementById('copy-status');let statusTimer;
 function announce(m){clearTimeout(statusTimer);statusBox.textContent=m;statusTimer=setTimeout(()=>{statusBox.textContent='';},6500);}

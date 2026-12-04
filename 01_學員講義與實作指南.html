@@ -66,7 +66,9 @@ html:has(#u4:not([hidden])) { scroll-behavior: auto; scroll-padding-top: var(--g
 }
 </style></head><body><header class="topbar"><div class="brand">林口康橋國際學校｜規格文件班</div><div class="top-links"><a href="02_%E7%B7%B4%E7%BF%92%E8%B3%87%E6%96%99/00_%E8%AA%B2%E5%A0%82%E7%B7%B4%E7%BF%92.html">課堂練習</a><a href="#unit1">單元一</a><a href="#unit3">單元三 追問</a><a href="#unit5">單元五 流程圖</a><a href="#unit6">單元六 整合</a><a href="#own">單元七 開發任務</a><a href="#checklist">檢核表</a><a href="02_%E7%B7%B4%E7%BF%92%E8%B3%87%E6%96%99/04_%E8%A8%AD%E5%82%99%E5%A0%B1%E4%BF%AE_Excel%E6%B5%81%E7%A8%8B%E8%A1%A8.xlsx" download>下載 Excel 公版</a><a href="03_%E6%88%91%E7%9A%84%E8%AA%B2%E5%A0%82%E7%B4%80%E9%8C%84.txt" download>下載課堂紀錄</a><button type="button" id="print-guide">列印／存成 PDF</button></div></header><div class="layout"><nav class="sidebar" aria-label="章節"><strong>選一個章節閱讀</strong><label for="chapter-search">篩選章節標題</label><input id="chapter-search" type="search" placeholder="例如：流程圖、驗收" autocomplete="off"><p class="nav-help">搜尋全文請按 Ctrl+F</p><a href="#section-1" data-topic="上課前先準備">上課前先準備</a><a href="#section-2" data-topic="今天的課程安排">今天的課程安排</a><a href="#section-3" data-topic="開場：好規格的標準">開場：好規格的標準</a><a href="#section-4" data-topic="單元一：用 5W1H 看懂一份規格">單元一：用 5W1H 看懂一份規格</a><a href="#section-5" data-topic="單元二：完整規格與寫作六招">單元二：完整規格與寫作六招</a><a href="#section-6" data-topic="單元三：組出第一則 Grill me 指令，取得規格草稿">單元三：組出第一則 Grill me 指令，取得規格草稿</a><a href="#section-7" data-topic="單元四：用 MarkText 讀懂並親自修改 Markdown 規格">單元四：用 MarkText 讀懂並親自修改 Markdown 規格</a><a href="#section-8" data-topic="單元五：畫出好的流程圖">單元五：畫出好的流程圖</a><a href="#section-9" data-topic="單元六：整合成完整規格，檢查交給別人能不能做">單元六：整合成完整規格，檢查交給別人能不能做</a><a href="#section-10" data-topic="單元七（課後）：用六欄 Prompt 把規格交給 AI 開發">單元七（課後）：用六欄 Prompt 把規格交給 AI 開發</a><a href="#section-11" data-topic="最後 Q&amp;amp;A">最後 Q&amp;A</a><a href="#section-12" data-topic="附錄 A：規格檢核表">附錄 A：規格檢核表</a><a href="#section-13" data-topic="附錄 B：Markdown 暖身（課前自學）">附錄 B：Markdown 暖身（課前自學）</a><a href="#section-14" data-topic="附錄 C：課後怎麼繼續">附錄 C：課後怎麼繼續</a></nav><main id="main"><div class="page-note">課堂依七個單元進行。指令與原始資料都可按「複製此段」；需要紙本時按右上角「列印／存成 PDF」，展開的內容會一起印出。</div><h1>規格文件班學員講義：寫出工程師與 AI 都能接手的需求規格</h1>
 <p>林口康橋國際學校｜教材日期 2026-12-04｜約兩小時，中間休息一次。</p>
-<p><a href="https://erichuang-kcislk.github.io/AI-Training-Spec-Practice/" target="_blank" rel="noopener noreferrer">開啟規格文件班線上講義</a></p>
+<blockquote>
+<p>上課主要開<a href="02_%E7%B7%B4%E7%BF%92%E8%B3%87%E6%96%99/00_%E8%AA%B2%E5%A0%82%E7%B7%B4%E7%BF%92.html">課堂練習頁</a>：七個單元的步驟、指令與練習都在那一頁。這份講義是課前準備、完整說明與附錄，需要時再回來查。</p>
+</blockquote>
 <p>前兩個單元用虛構的設備報修看懂完整規格的八節，練習把粗略的句子寫清楚。單元三起換成你選的題目。讓 AI 用 Grill me 訪談，先交付八節 Markdown 草稿，再用回答更新，畫出流程圖，再整合成一份能交給別人實作的規格書。課後再用初階班的六欄 Prompt，把規格交給 AI 開發。</p>
 <p>好規格只有一個標準：<strong>沒參加討論的人只看文件，就能做對、能驗收。</strong></p>
 <blockquote>
@@ -77,7 +79,7 @@ html:has(#u4:not([hidden])) { scroll-behavior: auto; scroll-padding-top: var(--g
 <p><a id="prepare"></a></p>
 <h2 id="section-1">上課前先準備</h2>
 <ol>
-<li>打開<a href="https://erichuang-kcislk.github.io/AI-Training-Spec-Practice/" target="_blank" rel="noopener noreferrer">課堂網站</a>，上課都從這裡開始，不用下載整包檔案。要存到自己電腦的只有 Excel 公版與課堂紀錄，課堂練習頁上方都有下載按鈕。</li>
+<li>打開<a href="https://kcislk-digital-development-center.github.io/AI-Training-Spec-Level/" target="_blank" rel="noopener noreferrer">課堂網站</a>，上課都從這裡開始，不用下載整包檔案。要存到自己電腦的只有 Excel 公版與課堂紀錄，課堂練習頁上方都有下載按鈕。</li>
 <li><strong>想好一個你想做的系統</strong>：如果今天要做一個系統，你想做什麼？寫在課堂紀錄的「課前」：一句話說明、現在怎麼做（或還沒有做法）、誰會用。單元三起整堂課都用它；想不出來也沒關係，可以用設備報修範例。</li>
 <li>可先開啟 <a href="02_%E7%B7%B4%E7%BF%92%E8%B3%87%E6%96%99/02_%E8%A6%8F%E6%A0%BC%E7%AF%84%E6%9C%AC.html">02_規格範本.md</a> 看章節。單元三會生成 <code>我的規格草稿.md</code>，後續都改這一份。在檔案總管打開「副檔名」顯示，避免存成 <code>.md.txt</code>。</li>
 <li>下載 <a href="03_%E6%88%91%E7%9A%84%E8%AA%B2%E5%A0%82%E7%B4%80%E9%8C%84.txt">03_我的課堂紀錄.txt</a>，存到自己的資料夾，用記事本填寫並按 <code>Ctrl+S</code>；瀏覽器裡的 TXT 預覽不能直接編輯。</li>

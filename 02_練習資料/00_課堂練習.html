@@ -146,7 +146,10 @@ html:has(#u3:not([hidden])) { scroll-padding-top: var(--grill-head-offset, 136px
 .grill-send button { padding: 9px 16px; font: inherit; font-weight: 700; border-radius: 7px; color: white; background: var(--accent); border: 1px solid var(--accent); cursor: pointer; }
 .grill-send button:disabled { background: #eae6f1; border-color: #d4cedf; color: #62596f; cursor: default; }
 .grill-help { font-size: 14px; color: var(--muted); margin: 6px 0 12px; }
-.grill-output > h3 { margin: 0; font-size: 22px; }
+.grill-output > h3, .grill-output-head h3 { margin: 0; font-size: 22px; }
+.grill-output-head { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px 12px; }
+.grill-output-copy { padding: 8px 16px; font: inherit; font-size: 16px; font-weight: 700; border-radius: 7px; color: white; background: var(--accent); border: 1px solid var(--accent); cursor: pointer; }
+.grill-output-copy:disabled { background: #eae6f1; border-color: #d4cedf; color: #62596f; cursor: default; }
 .grill-output pre { max-height: min(54vh, 550px); line-height: 1.65; }
 @media(max-width: 600px) {
   .grill-fields, .grill-output { padding: 12px; }
@@ -1152,8 +1155,8 @@ html:has(#u4:not([hidden])) { scroll-behavior: auto; scroll-padding-top: var(--g
 <p class="grill-draft-note">素材保存在這個瀏覽器。練習請使用虛構或去識別的內容。</p>
 </div>
 <aside class="grill-output" aria-labelledby="u3-preview">
-<h3 id="u3-preview">第一次送給 AI 的指令</h3>
-<p>複製按鈕會帶走下方全文。文件先列八節，4.2 留「流程圖待補」，沒有依據的地方留下問題。</p>
+<div class="grill-output-head"><h3 id="u3-preview">第一次送給 AI 的指令</h3><button type="button" class="grill-output-copy" data-copy="u3-prompt-text" data-copied="已複製第一次指令。到 ChatGPT 開新對話，選用 Grill Me 並貼上。 " aria-describedby="b-ready" disabled>一鍵複製</button></div>
+<p>按「一鍵複製」會帶走下方全文。文件先列八節，4.2 留「流程圖待補」，沒有依據的地方留下問題。</p>
 
 <pre id="u3-prompt-text" tabindex="0" aria-label="第一次指令全文">請用 Grill me 的方式協助我撰寫需求規格。第一則回覆先交付一份完整的 Markdown 規格草稿，再針對草稿裡最影響下一步的缺口問我問題。
 
@@ -2940,7 +2943,7 @@ let opened=[];window.addEventListener('beforeprint',()=>{opened=[...document.que
   const find = id => form.querySelector('#' + id);
   const output = find('u3-prompt-text');
   const template = output.textContent;
-  const copyButton = form.querySelector('[data-copy="u3-prompt-text"]');
+  const copyButtons = [...form.querySelectorAll('[data-copy="u3-prompt-text"]')]; // 左側送出列與右側指令標題各一顆
   const key = 'spec-u3-builder';
   const materialFields = [...form.querySelectorAll('[data-material]')];
   const round = find('b-round');
@@ -3108,7 +3111,7 @@ let opened=[];window.addEventListener('beforeprint',()=>{opened=[...document.que
       '[每輪與總題數]': '每輪最多 ' + perRound + ' 題，整段最多 ' + maxTotal + ' 題。'
     };
     output.textContent = template.replace(/\[我的工作片段與已知條件\]|\[依我的起點追問\]|\[每輪與總題數\]/g, token => tokens[token]);
-    copyButton.disabled = !ready;
+    copyButtons.forEach(button => { button.disabled = !ready; });
     find('b-ready').textContent = ready ? '可以複製了。送出後先下載草稿，再回答第一輪問題。' : '寫一句自己的經驗，或點一個案例，就能複製。';
     restore.hidden = !backup && !clearedDraft;
     restore.textContent = clearedDraft ? '復原清空' : '還原草稿';
@@ -3189,26 +3192,38 @@ let opened=[];window.addEventListener('beforeprint',()=>{opened=[...document.que
   refresh({save:false, normalize:true});
 })();
 
-// 勾選題：右側作答後，展開下方「對答案」時，每張答案卡顯示「你的答案」與對錯，答案區上方顯示答對幾題。
+// 勾選題與單選改寫題：右側作答後，展開下方「對答案」時，每張答案卡顯示「你的答案」與對錯，答案區上方顯示答對幾題。
 // 不存檔；重新整理會清空，與勾選題本身一致。
 (() => {
   const letters = text => {
     const m = (text || '').trim().match(/^([A-H](?:\s*(?:、|和|,|，|\+|及)\s*[A-H])*)/);
     return m ? [...new Set(m[1].match(/[A-H]/g))].sort() : [];
   };
+  // 題號：勾選題寫「第 N 題」，單元二的改寫題寫「第 N 步」。
   const qNum = el => {
-    const s = el && el.querySelector('strong');
-    const m = s && s.textContent.match(/第\s*(\d+)\s*題/);
+    const s = el && el.querySelector('strong, legend');
+    const m = s && s.textContent.match(/第\s*(\d+)\s*[題步]/);
     return m ? Number(m[1]) : null;
   };
+  const INPUTS = 'input[type="checkbox"], input[type="radio"]';
   // 一份勾選題（.split-questions）對到它後面第一個含答案卡的 <details>。
   const quizzes = [];
   const allDetails = [...document.querySelectorAll('details')].filter(d => d.querySelector('.answer-card'));
   document.querySelectorAll('.split-questions').forEach(pane => {
-    if (!pane.querySelector('input[type="checkbox"]')) return;
+    if (!pane.querySelector(INPUTS)) return;
     const questions = new Map();
     let current = null;
     for (const el of pane.children) {
+      if (el.tagName === 'FIELDSET' && qNum(el)) {
+        const opts = [];
+        el.querySelectorAll('label').forEach(label => {
+          const box = label.querySelector(INPUTS);
+          if (box && /^[A-H]$/.test(box.value)) opts.push({ letter: box.value, box, text: label.textContent.trim() });
+        });
+        questions.set(qNum(el), opts);
+        current = null;
+        continue;
+      }
       if (el.tagName === 'P' && qNum(el)) { current = qNum(el); questions.set(current, []); continue; }
       if (current && el.tagName === 'UL') {
         el.querySelectorAll('li').forEach(li => {
@@ -3270,7 +3285,7 @@ let opened=[];window.addEventListener('beforeprint',()=>{opened=[...document.que
 
   quizzes.forEach(quiz => {
     update(quiz);
-    quiz.pane.addEventListener('change', e => { if (e.target.matches('input[type="checkbox"]')) update(quiz); });
+    quiz.pane.addEventListener('change', e => { if (e.target.matches(INPUTS)) update(quiz); });
   });
 })();
 

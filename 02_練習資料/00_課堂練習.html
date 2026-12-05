@@ -292,6 +292,7 @@ html:has(#u4:not([hidden])) { scroll-behavior: auto; scroll-padding-top: var(--g
 @media (max-width:980px) {
   .tabs-page .tab-panel .split:not(.rewrite-practice) {height:auto;min-height:0;}
 }
+.task-preview-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 12px;margin-bottom:.6em}.task-preview-head h3{margin:0}.course-form .task-head-copy{margin:0;padding:8px 16px;font:inherit;font-size:16px;font-weight:700;border-radius:7px;color:#fff;background:var(--accent);border:1px solid var(--accent);cursor:pointer}@media print{.task-head-copy{display:none}}
 </style></head><body class="tabs-page"><div class="sticky-head"><header class="topbar"><div class="brand">林口康橋國際學校｜規格文件班</div><div class="top-links"><a href="../01_%E5%AD%B8%E5%93%A1%E8%AC%9B%E7%BE%A9%E8%88%87%E5%AF%A6%E4%BD%9C%E6%8C%87%E5%8D%97.html">講義（課前與附錄）</a><a href="01_%E8%A8%AD%E5%82%99%E5%A0%B1%E4%BF%AE_%E5%8E%9F%E5%A7%8B%E8%B3%87%E6%96%99.html">原始資料</a><a href="04_%E8%A8%AD%E5%82%99%E5%A0%B1%E4%BF%AE_Excel%E6%B5%81%E7%A8%8B%E8%A1%A8.xlsx" download>下載 Excel 公版</a><a href="../03_%E6%88%91%E7%9A%84%E8%AA%B2%E5%A0%82%E7%B4%80%E9%8C%84.txt" download>下載課堂紀錄</a><button type="button" id="print-guide">列印／存成 PDF</button></div></header><nav class="tabbar" aria-label="單元"><a href="#u1" data-tab="u1">單元一　5W1H</a><a href="#u2" data-tab="u2">單元二　規格與六招</a><a href="#u3" data-tab="u3">單元三　Grill me 起草</a><a href="#u4" data-tab="u4">單元四　Markdown</a><a href="#u5" data-tab="u5">單元五　流程圖</a><a href="#u6" data-tab="u6">單元六　整合與自評</a><a href="#u7" data-tab="u7">單元七　開發任務（課後）</a><a href="#qa" data-tab="qa">Q&amp;A</a></nav></div><div class="layout single"><main id="main"><div class="page-note">請依序切換單元。單元三開始使用自己的題目，單元六整理成一份規格書，單元七課後用六欄 Prompt 交給 AI。課堂紀錄可下載保存。</div><h1>規格文件班課堂練習：七個單元，一頁做完</h1>
 <section class="tab-panel" id="u1" aria-label="單元一　5W1H">
 
@@ -1121,10 +1122,10 @@ html:has(#u4:not([hidden])) { scroll-behavior: auto; scroll-padding-top: var(--g
 <label><input type="radio" name="b-mode" value="new"> 從頭開始</label>
 </fieldset>
 <label class="grill-field"><span id="b-name-label">最近哪件事卡住了？</span><textarea id="b-name" data-material rows="2" placeholder="例：明天校外教學，下午才收到家長的請假訊息，各車的點名表早上已經發了。"></textarea></label>
-<div class="grill-cases"><span>用校園案例試填</span><div class="grill-example-actions" data-cases="idea"><button type="button" data-fill="field-trip">校外教學前學生臨時請假</button>
-<button type="button" data-fill="class-cover">第二節要找代課老師</button></div><div class="grill-example-actions" data-cases="now"><button type="button" data-fill="car">公務車借用</button>
+<div class="grill-cases"><span>用校園系統案例試填</span><div class="grill-example-actions" data-cases="idea"><button type="button" data-fill="field-trip">校外教學請假名單</button>
+<button type="button" data-fill="class-cover">代課安排</button></div><div class="grill-example-actions" data-cases="now"><button type="button" data-fill="car">公務車借用</button>
 <button type="button" data-fill="repair">設備報修</button></div><div class="grill-example-actions" data-cases="new"><button type="button" data-fill="parent">家長說明會報名</button>
-<button type="button" data-fill="book-swap">首屆二手書交換</button></div></div>
+<button type="button" data-fill="book-swap">二手書交換登記</button></div></div>
 <p id="b-feedback" class="grill-feedback" role="status"></p>
 <div class="grill-send"><button type="button" data-copy="u3-prompt-text" data-copied="已複製第一次指令。到 ChatGPT 開新對話，選用 Grill Me 並貼上。 " disabled>複製第一次指令</button><a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">開啟 ChatGPT ↗</a></div>
 <p class="grill-help" id="b-ready" role="status">寫一句自己的經驗，或點一個案例，就能複製。</p>
@@ -2824,7 +2825,7 @@ Q09 哪裡有問題？</p>
 <p id="task-file-state" role="status">請選取單元六完成的 .md 檔；檔案只在你的瀏覽器讀取。</p>
 <fieldset><legend>這次交給誰？</legend><label><input type="radio" name="task-audience" value="ai" checked> 交給 AI 開發</label><label><input type="radio" name="task-audience" value="engineer"> 交給工程師</label></fieldset>
 </div><div class="task-preview">
-<h3>六欄 Prompt 預覽</h3><pre id="task-output" tabindex="0"></pre><p id="task-instruction"></p>
+<div class="task-preview-head"><h3>六欄 Prompt 預覽</h3><button type="button" id="task-head-copy" class="task-head-copy" data-copy="task-output" data-copied="已複製，請與同一份規格檔一起交付。" aria-describedby="task-instruction" disabled>一鍵複製</button></div><pre id="task-output" tabindex="0"></pre><p id="task-instruction"></p>
 <button type="button" id="task-copy" data-copy="task-output" data-copied="已複製，請與同一份規格檔一起交付。" disabled>複製六欄 Prompt</button>
 <button type="button" id="task-all-copy" data-copy="task-full" data-copied="Prompt 與規格全文已複製，可以直接貼上。" disabled>複製 Prompt 與規格全文</button>
 <pre id="task-full" hidden></pre>
@@ -2984,17 +2985,31 @@ let opened=[];window.addEventListener('beforeprint',()=>{opened=[...document.que
     }
   };
 
+  // 六個試填案例都寫成「一套小系統」：誰用、做什麼、存哪些資料、有哪些規則與待確認。
+  // 只用白話，不放原始資料的編號（例如 F01、S01），第一次看的人也讀得懂。
   const examples = {
     'field-trip': {
       mode: 'idea', lens: 'progress',
-      'b-name': '我是導師。明天校外教學，學務處早上已經發了分車表。下午一位家長來電說孩子不能去。我改了班上的名單，還得確認明早在車門口點名的老師拿到的是哪一版。'
+      'b-name': '我是導師。校外教學前一天，學務處早上發了分車表，下午家長來電說孩子不能去。我改了班上的名單，卻不確定明早在車門口點名的老師拿到的是哪一版。想做一個小系統，讓請假名單和各車點名表對得上。',
+      'b-goal': '導師登記請假後，帶隊老師打開手機就看到自己那一車最新的應到名單。',
+      'b-scope': '從導師登記學生請假，到帶隊老師看到更新後的點名名單。出發當天的點名打勾先不做。',
+      'b-who': '導師登記自己班的請假；學務處承辦管理分車表；帶隊老師只看自己那一車。',
+      'b-data': '分車表（車次、學生、帶隊老師）、請假紀錄（學生、日期、原因、登記人）。',
+      'b-rules': '導師只能登記自己班的學生（虛構教學條件）。',
+      'b-unknown': '出發前多久就不能再改名單？要問學務處承辦。'
     },
     'class-cover': {
       mode: 'idea', lens: 'conflict',
-      'b-name': '早上有位數學老師臨時請假，我在教務處幫忙找人代第二節。課表上有位同科老師那節沒排課，問了才知道他今天帶隊出去比賽。第一節快下課了，第二節由誰來上還沒定。'
+      'b-name': '我在教務處幫忙找代課。早上有位數學老師臨時請假，課表上同科老師第二節沒排課，問了才知道他今天帶隊比賽不在校。想做一個代課安排系統，查得到誰那一節真的有空，也留下誰代了哪一節。',
+      'b-goal': '承辦一次看到某一節可以代課的老師；代課老師確認後，承辦和請假老師都看得到結果。',
+      'b-scope': '從登記請假節次、查可代課老師，到代課老師確認接課。代課鐘點費的結算先不做。',
+      'b-who': '請假老師或教務處承辦登記請假節次；教務處承辦安排代課；代課老師確認接課。',
+      'b-data': '課表、教師請假與公出紀錄、代課紀錄（日期、節次、班級、代課老師）。',
+      'b-rules': '同一位老師同一節只能代一堂課（虛構教學條件）。',
+      'b-unknown': '代課老師婉拒時，承辦要自己改找下一位，還是由系統列出其他人選？要問教務處。'
     },
     car: {
-      mode: 'now', 'b-name': '公務車借用：同仁查空檔、申請，由總務組核准。',
+      mode: 'now', 'b-name': '公務車借用：讓同仁線上查空檔、申請借車，由總務組核准。',
       'b-now': '同仁打電話來借週五下午的車。我翻開借車登記簿，上一筆只寫「下午還車」，得先問清楚幾點還，才知道下一位能不能借。',
       'b-goal': '借車前查得到空檔；承辦看得到同一台車當天的借用情形。',
       'b-scope': '從查空檔到申請核准。這次先不做取車和還車登記。',
@@ -3004,32 +3019,34 @@ let opened=[];window.addEventListener('beforeprint',()=>{opened=[...document.que
       'b-unknown': '核准後還可以取消嗎？要問總務組承辦。'
     },
     parent: {
-      mode: 'new', 'b-name': '新生家長說明會首次分場次辦理，想讓家長自己選場次。',
+      mode: 'new', 'b-name': '新生家長說明會報名系統：今年首次分上、下午場，讓家長自己選場次。',
       'b-why': '往年只有一場，今年分上、下午場。家長打電話來問能不能選下午，承辦只能先記下意願，安排教室時還不知道兩場各有多少人。',
       'b-goal': '家長能確認自己報了哪一場；承辦隨時查得到各場人數。',
       'b-scope': '先做選場次、報名與取消；現場簽到暫不納入。',
       'b-who': '家長報名、教務處承辦安排場次；名額由誰核定仍待確認。',
-      'b-data': '說明會的場次清單、各場報名紀錄。',
+      'b-data': '說明會的場次清單（日期、時段、教室、名額）、各場報名紀錄（學生、家長、場次）。',
+      'b-rules': '一位新生只能報名一個場次（虛構教學條件）。',
       'b-unknown': '額滿時要停止報名還是開放候補？先問活動承辦。'
     },
     'book-swap': {
-      mode: 'new', 'b-name': '圖書館下學期想辦第一屆二手書交換，先讓各班登記願意帶來的書。',
+      mode: 'new', 'b-name': '二手書交換登記系統：圖書館下學期首次辦二手書交換，先讓各班導師登記要帶來的書。',
       'b-why': '活動還在籌備。承辦要先估該擺幾張桌子，導師也來問一套書要算一套還是分冊登記。這是第一次辦，收書方式還沒定。',
       'b-goal': '導師能登記班上要帶的書，圖書館承辦能按班級核對收書清單。',
       'b-scope': '從導師登記書名，到承辦確認收書清單。現場如何換書留到下一階段。',
       'b-who': '導師代班級登記，圖書館承辦核對清單並確認活動規則。',
       'b-data': '提供書籍的班級、書名、冊數。',
+      'b-rules': '登記截止後，導師不能自己修改，要請圖書館承辦處理（虛構教學條件）。',
       'b-unknown': '一套書要逐冊登記嗎？書裡有畫記還能收嗎？這兩件事要問圖書館承辦。'
     },
     repair: {
-      mode: 'now', 'b-name': '教室設備報修：同仁提出報修後能查到誰接手、處理到哪裡。',
-      'b-now': '同仁用訊息找人協助，處理結果散在不同對話，難以查到進度（S01）。',
-      'b-goal': '每張單都有人負責，修好後由提單人確認才結案（S02）。',
-      'b-scope': '從同仁報修到提單人確認或取消；採購、付款和真實通知串接不在本次範圍（F07、F08）。',
-      'b-who': '提單人看自己的單、承辦看被指派的單、管理者看全部並指派（F06）。',
-      'b-data': '地點、設備、問題描述必填，照片選填（F01）。',
-      'b-rules': '必填缺項時不成立，已填內容保留（F02）。管理者指派後進入處理中；承辦送出結果後由提單人確認，仍有問題回處理中（F03～F05）。只能在待指派時取消（F07）。',
-      'b-unknown': '照片格式與大小、儲存期限、實際管理者名單都還沒確認（F09）。'
+      mode: 'now', 'b-name': '教室設備報修系統：同仁線上報修，查得到誰接手、處理到哪裡。',
+      'b-now': '同仁用訊息找人協助，處理結果散在不同對話，事後很難查到進度。',
+      'b-goal': '每張報修單都有人負責；承辦修好後，由提單人確認才結案。',
+      'b-scope': '從同仁送出報修，到提單人確認修好或取消。採購、付款和真的發出通知，不在這次範圍。',
+      'b-who': '提單人看自己的單；承辦看被指派給自己的單；管理者看全部並指派承辦。',
+      'b-data': '地點、設備、問題描述必填，照片選填。',
+      'b-rules': '必填缺一項就不能送出，已填的內容保留。管理者指派後進入處理中；承辦送出處理結果後由提單人確認，仍有問題就回到處理中。只有待指派時可以取消。',
+      'b-unknown': '照片格式與大小、資料保存多久、實際的管理者是誰，都還沒確認。'
     }
   };
 
@@ -3900,7 +3917,8 @@ const flowDrawing = (() => {
   function showTask() {
     const engineer = audience[1].checked;
     const demand = requirements.value.trim(), scope = boundary.value.trim(), ac = accept.value.trim(), kind = form.value.trim();
-    const specName = spec ? '「' + spec.name + '」' : '（請選取單元六完成的 Markdown 規格書）';
+    // 還沒選檔時用課程統一的檔名，Prompt 仍可先複製；附件要在 AI 對話裡另外加入。
+    const specName = '「' + (spec ? spec.name : '我的需求規格.md') + '」';
     const acText = ac || '第 7 節中屬於本次範圍的驗收案例';
     let parts;
     if (engineer) {
@@ -3920,11 +3938,13 @@ const flowDrawing = (() => {
         '【檢查】\n完成後逐條對照' + acText + '，用表格列出：AC 編號、操作、預期結果、你的實作會看到什麼、是否已驗證。最後告訴我怎麼自己再測一次。'];
     }
     output.textContent = parts.join('\n\n');
-    by('task-instruction').textContent = engineer ? '把任務說明與同一份 .md 原檔一起交給工程師，約定要先試哪個驗收案例。' : '開新的 AI 對話，加入同一份 .md 附件，再貼上六欄 Prompt。不能附檔時，可複製 Prompt 與規格全文。';
+    by('task-instruction').textContent = (demand ? '' : '先在左邊填「這次想請 AI 做什麼」，就能複製。') + (engineer ? '把任務說明與同一份 .md 原檔一起交給工程師，約定要先試哪個驗收案例。' : '開新的 AI 對話，加入同一份 .md 附件，再貼上六欄 Prompt。不能附檔時，先選取規格檔，再按「複製 Prompt 與規格全文」。');
     by('task-copy').textContent = engineer ? '複製工程任務說明' : '複製六欄 Prompt';
     by('task-all-copy').textContent = engineer ? '複製任務說明與規格全文' : '複製 Prompt 與規格全文';
     const complete = Boolean(demand && spec);
-    by('task-copy').disabled = !complete;
+    // 六欄 Prompt 填了任務就能複製（標題旁與下方各一顆）；含規格全文的那顆要先選檔。
+    by('task-copy').disabled = !demand;
+    by('task-head-copy').disabled = !demand;
     by('task-all-copy').disabled = !complete;
     by('task-full').textContent = complete ? output.textContent + '\n\n---\n\n# 附件全文\n\n' + spec.text : '';
     save('spec-course-task-v1',{demand:requirements.value,scope:boundary.value,ac:accept.value,form:form.value,to:engineer?'engineer':'ai'});
